@@ -1,0 +1,10 @@
+{
+  "name": "claude-code-patterns-ja",
+  "version": "0.1.0",
+  "description": "Claude Code内部設計から抽出した開発強化ハーネス。カスタムエージェント（レビュー/デバッグ/セキュリティ/設計）+ フック（自動フォーマット/テスト/型チェック/ガード）+ スキル（設計先行/並列実行/全フロー/プラグイン開発）+ .claude/rules/テンプレート + CLAUDE.mdテンプレートの五位一体で、どのプロジェクトでもClaude Code同等の開発品質・速度を実現する。",
+  "author": {
+    "name": "Plusing"
+  },
+  "license": "MIT",
+  "keywords": ["harness", "agents", "hooks", "rules", "development-workflow"]
+}
